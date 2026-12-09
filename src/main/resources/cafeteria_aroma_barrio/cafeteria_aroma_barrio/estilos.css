@@ -1,0 +1,168 @@
+
+.root {
+    -cafe-oscuro: #4B2E1E;
+    -cafe: #6F4E37;
+    -cafe-hover: #5A3D2B;
+    -caramelo: #C69C6D;
+    -latte: #EAD7C0;
+    -crema: #FBF6EE;
+    -borde: #E2CFB8;
+    -texto: #3B2A20;
+
+    -fx-font-family: "Segoe UI", "Helvetica", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: -crema;
+    -fx-text-fill: -texto;
+}
+
+
+.encabezado {
+    -fx-background-color: linear-gradient(to right, -cafe-oscuro, -cafe);
+    -fx-padding: 16 25 16 25;
+}
+.encabezado .titulo {
+    -fx-text-fill: #FFF8EE;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+.encabezado .subtitulo {
+    -fx-text-fill: -latte;
+    -fx-font-size: 13px;
+}
+
+.vista {
+    -fx-background-color: -crema;
+}
+.seccion {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -cafe-oscuro;
+}
+.tarjeta {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: -borde;
+    -fx-border-radius: 8;
+    -fx-padding: 15;
+}
+.label {
+    -fx-text-fill: -texto;
+}
+.total {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -cafe;
+}
+
+.tab-pane > .tab-header-area > .tab-header-background {
+    -fx-background-color: -latte;
+}
+.tab {
+    -fx-background-color: transparent;
+    -fx-padding: 6 18 6 18;
+}
+.tab .tab-label {
+    -fx-text-fill: -cafe;
+    -fx-font-weight: bold;
+}
+.tab:selected {
+    -fx-background-color: -crema;
+    -fx-border-color: -caramelo;
+    -fx-border-width: 0 0 3 0;
+}
+.tab:selected .tab-label {
+    -fx-text-fill: -cafe-oscuro;
+}
+.tab-pane:focused > .tab-header-area > .headers-region > .tab:selected .focus-indicator {
+    -fx-border-color: transparent;
+}
+
+.button {
+    -fx-background-color: -cafe;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 6 14 6 14;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: -cafe-hover;
+}
+.button:pressed {
+    -fx-background-color: -cafe-oscuro;
+}
+.boton-secundario {
+    -fx-background-color: white;
+    -fx-text-fill: -cafe;
+    -fx-border-color: -caramelo;
+    -fx-border-radius: 6;
+}
+.boton-secundario:hover {
+    -fx-background-color: -latte;
+}
+.boton-peligro {
+    -fx-background-color: #A0522D;
+}
+.boton-peligro:hover {
+    -fx-background-color: #8B4513;
+}
+.text-field, .combo-box, .date-picker {
+    -fx-background-color: white;
+    -fx-border-color: -borde;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+}
+.text-field:focused, .combo-box:focused, .date-picker:focused {
+    -fx-border-color: -caramelo;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: -borde;
+}
+.table-view .column-header,
+.table-view .column-header-background,
+.table-view .filler {
+    -fx-background-color: -latte;
+}
+.table-view .column-header .label {
+    -fx-text-fill: -cafe-oscuro;
+    -fx-font-weight: bold;
+}
+.table-row-cell:odd {
+    -fx-background-color: #FDF9F3;
+}
+.table-row-cell:selected {
+    -fx-background-color: -caramelo;
+}
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: white;
+}
+
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: -borde;
+}
+.list-view .list-cell:odd {
+    -fx-background-color: #FDF9F3;
+}
+.list-view .list-cell:selected {
+    -fx-background-color: -caramelo;
+    -fx-text-fill: white;
+}
+.spinner {
+    -fx-border-color: -borde;
+}
+
+
+.ticket {
+    -fx-font-family: "Consolas", "Monospaced";
+    -fx-font-size: 12px;
+}
+.ticket .content {
+    -fx-background-color: #FFFDF8;
+}
+
+.separator .line {
+    -fx-border-color: -borde;
+}
